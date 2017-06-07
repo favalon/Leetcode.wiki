@@ -11,8 +11,7 @@ the template:
     `public List<Integer> slidingWindowTemplateByHarryChaoyangHe(String s, String t) {`
         `//init a collection or int value to save the result according the question.`
         `List<Integer> result = new LinkedList<>();`
-        `if(t.length()> s.length()) return result;`
-        
+        `if(t.length()> s.length()) return result;` 
         `//create a hashmap to save the Characters of the target substring.`
         `//(K, V) = (Character, Frequence of the Characters)`
         `Map<Character, Integer> map = new HashMap<>();`
