@@ -15,6 +15,7 @@ public class Solution {
         
         //create a hashmap to save the Characters of the target substring.
         //(K, V) = (Character, Frequence of the Characters)
+        //geOrDefault get frequency of K(in this template 'c') if not get a default value V(in this template '0').
         Map<Character, Integer> map = new HashMap<>();
         for(char c : t.toCharArray()){
             map.put(c, map.getOrDefault(c, 0) + 1);
