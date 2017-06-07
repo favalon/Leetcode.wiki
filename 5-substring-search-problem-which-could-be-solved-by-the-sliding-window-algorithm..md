@@ -5,7 +5,9 @@ so I sum up the algorithm template here. wish it will help you!
 
 the template:
 
- public class Solution {
+ 
+public class Solution {
+
     public List<Integer> slidingWindowTemplateByHarryChaoyangHe(String s, String t) {
         //init a collection or int value to save the result according the question.
         List<Integer> result = new LinkedList<>();
@@ -70,6 +72,7 @@ Minimum-window-substring
 https://leetcode.com/problems/minimum-window-substring/
 
 public class Solution {
+
     public String minWindow(String s, String t) {
         if(t.length()> s.length()) return "";
         Map<Character, Integer> map = new HashMap<>();
@@ -126,6 +129,7 @@ longest substring without repeating characters
 https://leetcode.com/problems/longest-substring-without-repeating-characters/
 
 public class Solution {
+
     public int lengthOfLongestSubstring(String s) {
         Map<Character, Integer> map = new HashMap<>();
         int begin = 0, end = 0, counter = 0, d = 0;
@@ -154,6 +158,7 @@ Longest Substring with At Most Two Distinct Characters
 https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/
 
 public class Solution {
+
     public int lengthOfLongestSubstringTwoDistinct(String s) {
         Map<Character,Integer> map = new HashMap<>();
         int start = 0, end = 0, counter = 0, len = 0;
@@ -179,6 +184,7 @@ Substring with Concatenation of All Words
 https://leetcode.com/problems/substring-with-concatenation-of-all-words/
 
 public class Solution {
+
     public List<Integer> findSubstring(String S, String[] L) {
         List<Integer> res = new LinkedList<>();
         if (L.length == 0 || S.length() < L.length * L[0].length())   return res;
@@ -232,6 +238,7 @@ Find All Anagrams in a String
 https://leetcode.com/problems/find-all-anagrams-in-a-string/
 
 public class Solution {
+
     public List<Integer> findAnagrams(String s, String t) {
         List<Integer> result = new LinkedList<>();
         if(t.length()> s.length()) return result;
