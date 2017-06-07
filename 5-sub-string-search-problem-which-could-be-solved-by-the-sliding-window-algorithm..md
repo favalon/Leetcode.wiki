@@ -5,6 +5,8 @@ Among all leetcode questions, I find that there are at least 5 substring search 
 so I sum up the algorithm template here. wish it will help you!
 
 the template:
+
+
 `public class Solution {`
     `public List<Integer> slidingWindowTemplateByHarryChaoyangHe(String s, String t) {`
         `//init a collection or int value to save the result according the question.`
